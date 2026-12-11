@@ -1,0 +1,10 @@
+# Gitleaks findings reviewed as false positives: example values from the
+# STACKIT Argus API specification and test fixtures (UUIDs, "test" users).
+# All of them exist only in the git history. Format: commit:file:rule:line
+61c9d7339fd1e5b9d795fe5db294e69938301e00:pkg/api/v1/object-storage/credentials-group/credentials-group_test.go:generic-api-key:159
+3cb7576e4f02249ece172126c1982d8655d2a207:pkg/api/v1/object-storage/access-keys/key_test.go:generic-api-key:21
+3cb7576e4f02249ece172126c1982d8655d2a207:pkg/api/v1/argus/credentials/credentials_test.go:generic-api-key:190
+3cb7576e4f02249ece172126c1982d8655d2a207:pkg/api/v1/argus/instances/instances_test.go:generic-api-key:113
+2183dc170f2aef8539e5b90ebd6c3b4e4ccaa162:pkg/services/argus/v1.0/argus.json:generic-api-key:3124
+2183dc170f2aef8539e5b90ebd6c3b4e4ccaa162:pkg/services/argus/v1.0/argus.json:generic-api-key:9316
+2183dc170f2aef8539e5b90ebd6c3b4e4ccaa162:pkg/services/argus/v1.0/argus.json:generic-api-key:13843
